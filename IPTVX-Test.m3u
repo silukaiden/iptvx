@@ -1697,6 +1697,8 @@ http://dszdxb.cn:99/PLTV/play/c/HgLLXXrXGtA5/jgGej3y6/tun88z/EZnI8ZmD4-uRJYGE
 http://dszdxb.cn:99/PLTV/play/c/xOKdyH47DxzO/jgGej3y6/tun88z/AjCZQ1op0os45Ade
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E7%BF%A1%E7%BF%A0.png" group-title="粤语频道",翡翠台
 http://dszdxb.cn:99/PLTV/play/c/xrMwP9JHrWGM/jgGej3y6/tun88z/75zaejrn7MilTNom
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E7%BF%A1%E7%BF%A0.png" group-title="粤语频道",翡翠台（公网备用）
+https://cdn6.cc.cd/163189/fct
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E7%BF%A1%E7%BF%A0.png" group-title="粤语频道",翡翠台(备)
 http://dszdxb.cn:99/PLTV/play/c/qgAwZICXrzNI/jgGej3y6/tun88z/7kgswtnvlQkHwyy7
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/TVB%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="粤语频道",TVB无线新闻
@@ -1719,6 +1721,8 @@ http://dszdxb.cn:99/PLTV/play/c/kpvYFUMGmBXo/jgGej3y6/tun88z/tLx0xZoFUrf7koje
 http://dszdxb.cn:99/PLTV/play/c/yt7JTbiJIvzC/jgGej3y6/tun88z/i94f3R4Vm5_OJlii
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/NOW%E6%96%B0%E9%97%BB.png" group-title="粤语频道",NOW新闻
 http://dszdxb.cn:99/PLTV/play/c/Vy_5wXUtOU0R/jgGej3y6/tun88z/eKdko2HzuPLI0FrC
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/NOW%E6%96%B0%E9%97%BB.png" group-title="粤语频道",NOW新闻（公网备用）
+https://fast.hidns.vip/163189/now
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/NOW%E7%9B%B4%E6%92%AD.png" group-title="粤语频道",NOW直播
 http://dszdxb.cn:99/PLTV/play/c/BRKosOuNxnr0/jgGej3y6/tun88z/GQEMUqWrrgYkxuTP
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/NOW%E8%B4%A2%E7%BB%8F.png" group-title="粤语频道",NOW财经
