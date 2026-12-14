@@ -5,6 +5,10 @@ https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="GuangdongTVAmerica.us@SD" tvg-logo="https://i.imgur.com/7J4qGjA.png" group-title="粤语 | 广东话",广东电视美洲台（粤普双语节目）
 https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
+#EXTINF:-1 tvg-id="NowNews.hk" group-title="粤语 | 广东话",Now 新闻台 332
+https://fast.hidns.vip/163189/now
+#EXTINF:-1 tvg-id="Jade.hk@SD" group-title="粤语 | 广东话",香港翡翠台 TVB Jade
+https://cdn6.cc.cd/163189/fct
 #EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-logo="https://i.imgur.com/HGLFdfk.png" group-title="中文 | 普通话",CCTV-4 中文国际欧洲版
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" tvg-logo="https://i.imgur.com/XOL1Hph.png" group-title="中文 | 普通话",浙江国际
